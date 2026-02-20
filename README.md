@@ -1,7 +1,4 @@
 <!-- HERO SECTION -->
-<p align="center">
-  <img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" alt="3D Project Animation" width="400"/>
-</p>
 
 <h1 align="center">🌀 Anudip Foundation Final Project - DPBA</h1>
 
